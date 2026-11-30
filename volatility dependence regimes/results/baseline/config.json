@@ -1,0 +1,39 @@
+{
+  "name": "baseline",
+  "a": [
+    0.1,
+    1,
+    10
+  ],
+  "c": [
+    1
+  ],
+  "d": [
+    0.04
+  ],
+  "eta_min": 0.001,
+  "eta_max": 10,
+  "eta_points": 17,
+  "loc_min": 0.0,
+  "loc_max": 0.99,
+  "loc_points": 21,
+  "max_rho": 0.999,
+  "b_max": 1000.0,
+  "qubits": 8,
+  "cutoff": 6.0,
+  "maturity": 1.0,
+  "eps": [
+    0.01,
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06
+  ],
+  "n_fft": 16384,
+  "max_fft": 1048576,
+  "numerical_tol": 1e-09,
+  "moment_tol": 0.0002,
+  "max_cases": 20000,
+  "save_states": false,
+  "no_plots": false
+}
