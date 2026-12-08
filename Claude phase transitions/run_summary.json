@@ -1,0 +1,64 @@
+{
+  "settings": {
+    "panels": [
+      "option_2013",
+      "option_2020",
+      "spx_returns_2019_2020"
+    ],
+    "maturity": 1.0,
+    "extra_maturities": [
+      0.019230769230769232,
+      0.08333333333333333,
+      0.25,
+      2.0
+    ],
+    "maturity_stride": 10,
+    "qubits_min": 3,
+    "qubits_max": 11,
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      12,
+      16
+    ],
+    "abs_cutoffs": [
+      1.0,
+      2.5
+    ],
+    "offsets": [
+      0.25,
+      0.5
+    ],
+    "alignment_stride": 5,
+    "layers": 6,
+    "n_fft": 131072,
+    "max_fft": 4194304,
+    "fft_sigmas": 40.0,
+    "numerical_tol": 1e-09,
+    "moment_tol": 0.0002,
+    "max_states": 0,
+    "workers": 8
+  },
+  "eps": [
+    0.01,
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06
+  ],
+  "panels": {
+    "option_2013": "heston/heston_params_2013.csv",
+    "option_2020": "heston/heston_params_2020.csv",
+    "spx_returns_2019_2020": "heston/SPX_generated_heston_params_2019_2020.csv"
+  },
+  "states": 1162,
+  "status_counts": {
+    "ok": 1162
+  },
+  "result_rows": 122436,
+  "elapsed_seconds": 94.6
+}
