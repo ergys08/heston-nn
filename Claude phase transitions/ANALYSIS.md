@@ -1,5 +1,8 @@
 # Sigma/Delta experiment: what the results show
 
+> **Superseded in part.** This analysis covers greedy, unoptimised layers only. With optimised gates the
+> conclusions about depth and about `L = 8*sigma` change; see `WORKFLOW.md`.
+
 Analysis of `results.csv.gz` (run committed as `4c12eaa`). Every number below
 is in `analysis_numbers.json` or `analysis_rule_by_depth.csv`, both written by
 

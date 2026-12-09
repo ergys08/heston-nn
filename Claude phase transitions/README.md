@@ -125,3 +125,11 @@ membership, FFT settings and numerical checks, `status`.
   are capped by that.
 - Layer results are for the greedy construction as implemented in
   `MPS/circuit.py`, with no variational optimisation afterwards.
+
+## Follow-on work in this folder
+
+- `ANALYSIS.md`, `analyse_results.py`: analysis of this experiment (greedy layers).
+- `WORKFLOW.md`, `heston_workflow.py`: the automated state-preparation workflow
+  with optimised gates that came out of it, with `workflow_validation.py` and
+  `workflow_analysis.py` and their outputs (`workflow_*.csv`, `workflow_numbers.json`,
+  `workflow_figure.png`).
